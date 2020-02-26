@@ -1,4 +1,4 @@
-usage: **python3** __main__. **~p1**=\<P1 NAME\> **~p1c**=\<COLOR NAME OR HEX STRING\> **~p2**=\<P2 NAME\> **~p2c**=\<COLOR NAME OR HEX STRING\>
+usage: python3 __main__. ~p1\<P1 NAME\> ~p1c=\<COLOR NAME OR HEX STRING\> ~p2=\<P2 NAME\> ~p2c=\<COLOR NAME OR HEX STRING\>
 
 Pong (by [Inspyre Softworks](https://softworks.inspyre.tech)) is just as it seems; our version of the Atari hit;
 Pong
